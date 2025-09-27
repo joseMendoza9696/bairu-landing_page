@@ -1,7 +1,5 @@
 import { useState } from 'react'
 import { 
-  Menu, 
-  X, 
   CheckCircle, 
   Star,
   ChevronDown,
@@ -14,7 +12,6 @@ import feature2 from './assets/feature2.png'
 import feature3 from './assets/feature3.png'
 
 function App() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [openFaq, setOpenFaq] = useState<number | null>(null)
 
   const toggleFaq = (index: number) => {
